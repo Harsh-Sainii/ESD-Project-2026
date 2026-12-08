@@ -2,11 +2,6 @@
 -- Academic ERP - Use Case 5.2 : Compute Student Specialisation
 -- insert_data.sql : sample data
 -- Run after alter_tables.sql
---
--- !!! BEFORE RUNNING: replace the two login emails below with the two
--- !!! Google accounts you will use in the demo:
--- !!!   ADMIN login   -> admin.erp.demo@gmail.com   (employee in Admin dept)
--- !!!   STUDENT login -> student.erp.demo@gmail.com (a student = Normal User)
 -- =====================================================================
 
 USE academic_erp;
@@ -21,7 +16,7 @@ INSERT INTO departments (department_id, name, capacity) VALUES
 
 -- ---------- Employees ----------
 INSERT INTO employees (employee_id, first_name, last_name, email, title, photograph_path, department) VALUES
-    (1, 'Ravi',    'Kumar',     'admin.erp.demo@gmail.com',    'Admin Officer',       NULL, 1),
+    (1, 'Ravi',    'Kumar',     'harshsaini1341@gmail.com',    'Admin Officer',       NULL, 1),
     (2, 'Priya',   'Menon',     'priya.menon@example.com',     'Admin Assistant',     NULL, 1),
     (3, 'Suresh',  'Pillai',    'suresh.pillai@example.com',   'Accounts Officer',    NULL, 2),
     (4, 'Anil',    'Deshpande', 'anil.deshpande@example.com',  'Professor',           NULL, 5),
@@ -93,7 +88,7 @@ INSERT INTO students (student_id, roll_number, first_name, last_name, email, pho
     ( 8, 'MT2026008',  'Sneha',  'Gupta',    'sneha.gupta@example.com',    NULL, 3.55, 0, 2028, 2, NULL),
     ( 9, 'IMT2026009', 'Vikram', 'Joshi',    'vikram.joshi@example.com',   NULL, NULL, 0, 2031, 3, NULL),
     (10, 'IMT2026010', 'Ishita', 'Rao',      'ishita.rao@example.com',     NULL, 3.05, 0, 2031, 3, NULL),
-    (11, 'MT2026011',  'Demo',   'Student',  'student.erp.demo@gmail.com', NULL, 3.40, 0, 2028, 1, NULL),
+    (11, 'MT2026011',  'Demo',   'Student',  'harsh10107000@gmail.com', NULL, 3.40, 0, 2028, 1, NULL),
     (12, 'MT2026012',  'Neha',   'Kulkarni', 'neha.kulkarni@example.com',  NULL, 3.15, 0, 2028, 1, NULL);
 
 -- ---------- Courses selected by students ----------

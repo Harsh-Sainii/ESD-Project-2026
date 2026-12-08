@@ -38,7 +38,7 @@ class SpecialisationApiTest {
     }
 
     private static org.springframework.test.web.servlet.request.RequestPostProcessor student() {
-        return oidcLogin().idToken(t -> t.claim("email", "student.erp.demo@gmail.com"))
+        return oidcLogin().idToken(t -> t.claim("email", "aarav.sharma@example.com"))
                 .authorities(new SimpleGrantedAuthority("ROLE_USER"));
     }
 
@@ -129,8 +129,8 @@ class SpecialisationApiTest {
     void student_seesOwnSpecialisation() throws Exception {
         mvc.perform(get("/api/student/specialisation").with(student()))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.summary.rollNumber").value("MT2026011"))
-                .andExpect(jsonPath("$.summary.primarySpecialisation").value("Data Science"));
+                .andExpect(jsonPath("$.summary.rollNumber").value("MT2026001"))
+                .andExpect(jsonPath("$.summary.primarySpecialisation").value("Theory & Systems"));
     }
 
     @Test
